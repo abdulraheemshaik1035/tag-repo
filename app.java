@@ -16,5 +16,5 @@ public class Main {
         int num1 = scanner.nextInt(60);
 
         System.out.print("Enter second integer: ");
-        int num2 = scanner.nextInt(70);
+        int num2 = scanner.nextInt(600);
 //this is extra line added by dev2
