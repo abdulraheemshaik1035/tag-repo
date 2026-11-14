@@ -8,7 +8,7 @@ public class Main {
         
         // 1. Ask the user for their name
         System.out.print("Enter your name: ");
-        String name = scanner.nextLine(900);
+        String name = scanner.nextLine(90000);
         String name = scanner.nextLine(5000);
         System.out.println("Hello, " + name + "!\n");
 
